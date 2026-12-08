@@ -10,6 +10,12 @@ Kindle pulls whichever one is selected:
   it's on, the last six cycles, and the latest purchases. The goal is simply to make spending
   visible, so it gets noticed (and trimmed) before the statement arrives.
 
+| On the counter | |
+|---|---|
+| ![The Kindle showing the weather screen](docs/images/photo_weather.jpg) | ![The Kindle showing the spending screen with demo data](docs/images/photo_spending.jpg) |
+
+The rendered screens (the spending numbers here and in the photo are made-up demo data):
+
 | Weather | Spending (demo data) |
 |---|---|
 | ![Weather screen](docs/images/weather.png) | ![Spending screen](docs/images/spending.png) |
