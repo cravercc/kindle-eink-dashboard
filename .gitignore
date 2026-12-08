@@ -1,0 +1,20 @@
+# Secrets and personal settings (examples are committed instead)
+.env
+.gmail_token.json
+client_secret*.json
+config.json
+display.json
+kindle/einkdisplay/server_url
+
+# Card data, rendered images, logs
+data/
+out/
+logs/
+
+# SF Symbols are Apple's: export them locally (scripts/export_symbols.swift), never commit
+assets/symbols/
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

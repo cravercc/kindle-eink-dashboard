@@ -1,0 +1,13 @@
+{
+  "location": {
+    "name": "Denver",
+    "lat": 39.7392,
+    "lon": -104.9903,
+    "timezone": "America/Denver"
+  },
+  "card": {
+    "alert_senders": ["alerts.example-bank.com"],
+    "monthly_target": 2500,
+    "closing_day": 24
+  }
+}
